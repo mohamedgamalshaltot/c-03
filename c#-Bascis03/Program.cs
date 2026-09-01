@@ -10,15 +10,17 @@ namespace c__Bascis03
             
           
           
-            #region Question 9
-            //Given int pages = 464;, convert it into a string using ToString() and print its type using GetType() to prove it's now a string.
-            
-                int pages2 = 464;
-                string pagesAsString = pages2.ToString();
-                Console.WriteLine(pagesAsString);
-                Console.WriteLine(pagesAsString.GetType());
+         
+            #region Question 10
+            //Declare int copies = 100;. Box it into an object variable, then unbox it back into a new int variable, and print both.
 
+            int copies = 100;
+            object obj = copies;
+            int unboxedCopies = (int)obj;
+            Console.WriteLine(copies);
+            Console.WriteLine(unboxedCopies);
             #endregion
+           
             
            
            
