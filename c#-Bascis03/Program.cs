@@ -11,17 +11,23 @@ namespace c__Bascis03
           
           
          
-            #region Question 10
-            //Declare int copies = 100;. Box it into an object variable, then unbox it back into a new int variable, and print both.
+           
+            #region Question 11
+            
+                //Given int pages = 464;, write an if / else statement that prints "Long Book" if pages is greater than 300, otherwise prints "Short Book".
+                int Pages = 464;
+                if (Pages > 300)
+                {
+                    Console.WriteLine("Long Book");
+                }
+                else
+                {
+                    Console.WriteLine("Short Book");
+                }
 
-            int copies = 100;
-            object obj = copies;
-            int unboxedCopies = (int)obj;
-            Console.WriteLine(copies);
-            Console.WriteLine(unboxedCopies);
             #endregion
            
-            
+           
            
            
         }
