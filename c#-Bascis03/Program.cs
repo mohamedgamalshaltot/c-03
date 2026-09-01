@@ -9,19 +9,17 @@ namespace c__Bascis03
         {
             
           
-            #region Question 8
-            //Given string yearText = "2023";, convert it using int.Parse(). Then given string badText = "abc";, use int.TryParse() to safely try converting it, and print "Invalid number" if it fails.
-            string yearText = "2023";
-            int year = int.Parse(yearText);
-            Console.WriteLine(year);
+          
+            #region Question 9
+            //Given int pages = 464;, convert it into a string using ToString() and print its type using GetType() to prove it's now a string.
+            
+                int pages2 = 464;
+                string pagesAsString = pages2.ToString();
+                Console.WriteLine(pagesAsString);
+                Console.WriteLine(pagesAsString.GetType());
 
-            string badText = "abc";
-            bool isValid = int.TryParse(badText, out int badNumber);
-            if (!isValid)
-            {
-                Console.WriteLine("Invalid number");
-            }
             #endregion
+            
            
            
         }
