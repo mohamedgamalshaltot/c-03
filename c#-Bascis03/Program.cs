@@ -8,24 +8,19 @@ namespace c__Bascis03
         static void Main(string[] args)
         {
             
-          
-          
-         
-           
-            #region Question 11
-            
-                //Given int pages = 464;, write an if / else statement that prints "Long Book" if pages is greater than 300, otherwise prints "Short Book".
-                int Pages = 464;
-                if (Pages > 300)
-                {
-                    Console.WriteLine("Long Book");
-                }
-                else
-                {
-                    Console.WriteLine("Short Book");
-                }
+            #region Question 12
+            // Given int pages = 464; and bool isAvailable = true;, print "You can borrow this book" only if pages is greater than 300 and isAvailable is true.Use the && operator.
 
+            {
+                int Pages02 = 464;
+                bool isAvailable = true;
+                if (Pages02 > 300 && isAvailable)
+                {
+                    Console.WriteLine("You can borrow this book");
+                }
+            }
             #endregion
+           
            
            
            
